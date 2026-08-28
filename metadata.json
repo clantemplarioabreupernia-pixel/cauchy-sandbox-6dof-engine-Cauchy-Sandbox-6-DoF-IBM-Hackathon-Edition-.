@@ -1,0 +1,6 @@
+{
+  "name": "Cauchy Sandbox - Aether Arcade & Bio-Quantum Physics Engine",
+  "description": "Deterministic 6-DoF Cauchy Stress Tensor Engine, Z3 Formal Refractive Index Guard, and Cauchy Dispersion GLSL Shader for Solid Digital Matter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
